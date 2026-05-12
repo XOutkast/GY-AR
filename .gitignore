@@ -27,3 +27,6 @@ bin/
 obj/
 node_modules/
 *.log
+
+# EXCLUDERA
+C-projects/
