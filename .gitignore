@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+
+# Environment files
+.env
+.env.*
+
+# Node/frontend
+dist/
+coverage/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build outputs
+bin/
+obj/
+node_modules/
+*.log
